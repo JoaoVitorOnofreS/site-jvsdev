@@ -1,0 +1,9 @@
+[build]
+  command = "npm run build"
+  publish = ".next"
+
+[build.environment]
+  NODE_VERSION = "22"
+
+# O adaptador oficial de Next.js é detectado automaticamente pela Netlify.
+# Cadastre NEXT_PUBLIC_WHATSAPP_NUMBER e NEXT_PUBLIC_SITE_URL no painel.
